@@ -1,13 +1,176 @@
 <!DOCTYPE html>
 <html class="page" lang="ru">
-  <head>
-    <meta charset="UTF-8">
-    <title>Название проекта</title>
-    <meta name="viewport" content="width=device-width,initial-scale=1">
-    <link rel="stylesheet" href="styles/styles.css">
-    <script src="scripts/index.js" defer></script>
-  </head>
-  <body class="page__body">
-    <header class="header">Шапка</header>
-  </body>
+<head>
+  <meta charset="UTF-8">
+  <title>Cat Energy — Функциональное питание для котов</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="styles/styles.css">
+  <script src="scripts/index.js" defer></script>
+</head>
+<body class="page__body">
+  <!-- Блок Шапка (Header) -->
+  <header class="header">
+    <!-- Элемент Логотипа -->
+    <div class="logo header__logo">
+      <img src="/image/logo-desktop (1).svg" alt="Логотип Cat Energy" width="202" height="59">
+    </div>
+    <!-- Элемент Навигационного меню -->
+    <nav class="nav header__nav">
+      <ul class="menu nav__menu">
+        <li class="menu__item"><a href="#" class="menu__link menu__link--active">главная</a></li>
+        <li class="menu__item"><a href="#" class="menu__link">каталог продукции</a></li>
+        <li class="menu__item"><a href="#" class="menu__link">подбор программы</a></li>
+      </ul>
+    </nav>
+  </header>
+  <!-- Блок Главного контента (Hero-блок) -->
+  <main class="main-content">
+    <section class="hero">
+      <!-- Левая колонка с текстом -->
+      <div class="hero__content-block hero__content-block--left">
+        <h1 class="hero__title">Функциональное питание для котов</h1>
+        <p class="hero__subtitle">занялся собой? займись котом</p>
+        <!-- Элемент Кнопки -->
+        <button class="button hero__button hero__button--green" type="button">подобрать программу</button>
+      </div>
+      <!-- Правая колонка с изображением -->
+      <div class="hero__image-block hero__image-block--right">
+        <img src="/image/index-can.jpg" alt="Пакет корма Cat Energy с курицей" width="552" height="499"
+          class="hero__image"> >
+      </div>
+    </section>
+    <!-- Блок Секции с предложениями -->
+    <section class="diet-options">
+      <!-- Блок: Похудение (Левая секция) -->
+      <div class="diet-options__item diet-options__item--slim">
+        <div class="diet-options__icon">
+        </div>
+        <h2 class="diet-options__title">похудение</h2>
+        <p class="diet-options__text">
+          Ваш кот мечтает блистать в новом сезоне и снизить избыточный вес?
+          Пора на диету! Серия Cat Energy Slim поможет вашему питомцу сбросить лишний вес.
+        </p>
+        <!-- Элемент Кнопки-ссылки -->
+        <a href="#" class="button diet-options__button">каталог slim</a>
+      </div>
+      <!-- Блок: Набор массы (Правая секция) -->
+      <div class="diet-options__item diet-options__item--pro">
+        <h2 class="diet-options__title">набор массы</h2>
+        <p class="diet-options__text">
+          Подкачать мускулатуру, стать сильнее и активнее?
+          Серия Cat Energy Pro поможет вашему коту нарастить необходимую мышечную массу!
+        </p>
+        <!-- Элемент Кнопки-ссылки -->
+        <a href="#" class="button diet-options__button">каталог pro</a>
+      </div>
+    </section>
+    <!-- Блок: Как это работает -->
+    <section class="how-it-works">
+      <h2 class="how-it-works__title">Как это работает</h2>
+      <!-- Элемент: Шаг 1 -->
+      <div class="step how-it-works__step how-it-works__step--1">
+        <div class="step__content">
+          <p class="step__text">Функциональное питание содержит только полезные натуральные вещества.</p>
+        </div>
+      </div>
+      <!-- Элемент: Шаг 2 -->
+      <div class="step how-it-works__step how-it-works__step--2">
+        <div class="step__content">
+          <p class="step__text">Выпускается в виде порошка, который удобно давать вместе с едой.</p>
+        </div>
+      </div>
+      <!-- Элемент: Шаг 3 -->
+      <div class="step how-it-works__step how-it-works__step--3">
+        <div class="step__content">
+          <p class="step__text">Заменяет один или несколько приёмов пищи на основе функционального питания.</p>
+        </div>
+      </div>
+      <!-- Элемент: Шаг 4 -->
+      <div class="step how-it-works__step how-it-works__step--4">
+        <div class="step__content">
+          <p class="step__text">Уже через месяц вы заметите улучшение внешнего вида и здоровья вашего питомца!</p>
+        </div>
+      </div>
+    </section>
+    <!-- Блок: Живой пример -->
+    <section class="case-study">
+      <h2 class="case-study__title">Живой пример</h2>
+      <div class="case-study__content">
+        <div class="case-study__stats">
+          <!-- Элемент: Статистика веса -->
+          <div class="stat case-study__stat">
+            <span class="stat__value">5 КГ</span>
+            <span class="stat__label">потеря веса</span>
+          </div>
+          <!-- Элемент: Статистика времени -->
+          <div class="stat case-study__stat">
+            <span class="stat__value">60 ДНЕЙ</span>
+            <span class="stat__label">продолжительность программы</span>
+          </div>
+          <!-- Элемент: Стоимость -->
+          <div class="stat case-study__stat">
+            <span class="stat__value">15 000 РУБ.</span>
+            <span class="stat__label">затраты на питание</span>
+          </div>
+        </div>
+        <!-- Элемент: Изображение кота -->
+        <div class="case-study__image-block">
+          <img src="#" alt="До и после: кот до и после применения корма" class="case-study__image">
+        </div>
+      </div>
+    </section>
+    <!-- Блок: контакты -->
+    <section class="contacts">
+      <h2 class="visually-hidden">Контакты</h2>
+      <p class="contacts__description">Приглашаем к сотрудничеству дилеров!</p>
+      <address class="contacts__address">ул. Большая Конюшенная, д. 19/8 Санкт-Петербург</address>
+        <!--блок с картой-->
+        <div class="contacts__map">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1998.603625719817!2d30.320472477304122!3d59.938719162093584!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4696310fca145cc1%3A0x42b32648d8238007!2z0JHQvtC70YzRiNCw0Y8g0JrQvtC90Y7RiNC10L3QvdCw0Y8g0YPQuy4sIDE5LzgsINCh0LDQvdC60YIt0J_QtdGC0LXRgNCx0YPRgNCzLCAxOTExODY!5e0!3m2!1sru!2sru!4v1705611894584!5m2!1sru!2sru"
+            allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </section>
+  </main>
+  <!-- Блок: Подвал страницы (Footer) -->
+  <footer class="footer">
+    <!-- Элемент: Логотип бренда -->
+    <div class="footer__logo-block">
+      <a href="/" class="footer__logo">
+        <span class="footer__logo-text">CAT ENERGY</span>
+      </a>
+    </div>
+    <!-- Элемент: Социальные сети и мессенджеры -->
+    <div class="footer__socials">
+      <a href="" class="footer__socials-second-logo">
+        <span class="visually-hidden">логотип cat energy</span>
+      </a>
+      <ul class="footer__socials socials-list">
+        <li class="socials-list__item">
+          <a href="https://vk.com/htmlacademy" class="socials-list__link socials-list__link--vkontakte">
+            <span class="visually-hidden">Ссылка на страницу в Вконтакте</span>
+          </a>
+        </li>
+        <li class="socials-list__item">
+          <a href="https://www.youtube.com/user/htmlacademyru" class="socials-list__link socials-list__link--youtube">
+            <span class="visually-hidden">Ссылка на канал в Ютубе</span>
+          </a>
+        </li>
+        <li class="socials-list__item">
+          <a href="https://t.me/htmlacademy" class="socials-list__link socials-list__link--telegram">
+            <span class="visually-hidden">Ссылка на канал в Телеграме</span>
+          </a>
+        </li>
+      </ul>
+      <a class="footer__socials-htmlacademy-link" href="https://htmlacademy.ru/intensive/adaptive">
+        <span class="visually-hidden">ссылка на htmlacademy</span>
+      </a>
+    </div>
+    <!-- Элемент: Информация об школе -->
+    <div class="footer__copyright">
+      <span class="footer__text">HTML Academy</span>
+      <img src="#" alt="Логотип HTML Academy" class="footer__logo-academy">
+    </div>
+  </footer>
+</body>
 </html>
